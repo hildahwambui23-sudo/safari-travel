@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Safaris Travels</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 50px;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .destinations {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 300px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px;
+        }
+
+        .card p {
+            margin: 10px;
+            color: gray;
+        }
+
+        .booking {
+            background: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 12px;
+            border: none;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+
+        .whatsapp {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .whatsapp a {
+            background: #25D366;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Safaris Travels</h1>
+    <p>Your journey from Nairobi to Nakuru & Mombasa starts here</p>
+</header>
+
+<div class="container">
+
+    <h2>Our Destinations</h2>
+
+    <div class="destinations">
+
+        <!-- Nakuru -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68" alt="Nakuru">
+            <h3>Nairobi → Nakuru</h3>
+            <p>Enjoy a smooth trip to Nakuru at only <b>KES 300</b></p>
+        </div>
+
+        <!-- Mombasa -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Mombasa">
+            <h3>Nairobi → Mombasa</h3>
+            <p>Travel to the coast for just <b>KES 500</b></p>
+        </div>
+
+    </div>
+
+    <!-- Booking Section -->
+    <div class="booking">
+        <h2>Book Your Trip</h2>
+
+        <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Select Destination</label>
+            <select>
+                <option>Nakuru - KES 300</option>
+                <option>Mombasa - KES 500</option>
+            </select>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+
+    <!-- WhatsApp -->
+    <div class="whatsapp">
+        <p>Need help?</p>
+        <a href="https://wa.me/254758606265" target="_blank">
+            Chat on WhatsApp
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Safaris Travels | Nairobi</p>
+</footer>
+
+</body>
+</html>
